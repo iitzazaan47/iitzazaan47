@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Muhammad Azaan</h1>
-<h3 align="center">A passionate Websitte developer from Pakistan</h3>
+<h3 align="center">A passionate Website developer from Pakistan</h3>
 
 - 🔭 I’m currently working on **Jarvis Using python**
 
